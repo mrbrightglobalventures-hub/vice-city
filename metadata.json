@@ -1,0 +1,8 @@
+{
+  "name": "VICE CITY: STREET DOMINION",
+  "description": "A playable 3D open-world action crime game set in a neon desert metropolis with drivable vehicles, missions, combat, and a dynamic police pursuit system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
